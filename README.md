@@ -13,7 +13,7 @@ Trainer turned implementation engineer. Nearly twenty years coaching people one 
 
 ### Data Quality, ML & QA
 - **[Data-Quality Monitor](https://github.com/MichaelMartiradonna/data-quality-monitor)** — DuckDB SQL checks for schema drift, volume, null rate, and PSI distribution shift; caught `8/8` planted faults with `0` false alarms (`89` checks, `14` tests). [Live HTML health report](https://michaelmartiradonna.github.io/data-quality-monitor/)
-- **[Ames Home-Price Lab](https://github.com/MichaelMartiradonna/ames-housing-mlops)** — end-to-end ML service (`MAE $17,765` on `586` held-out homes, `72%` below baseline, `86` tests, Docker & CI). [Live demo](https://ames-home-price-lab.streamlit.app/) · [Tableau dashboard](https://public.tableau.com/app/profile/michael.martiradonna/viz/AmesHomeSalesandModelError/AmesHomeSalesModelError) · [Video, 5:45](https://youtu.be/1mW6WnJn5k4)
+- **[Ames Home-Price Lab](https://github.com/MichaelMartiradonna/ames-housing-mlops)** — end-to-end ML service (`MAE $17,765` on `586` held-out homes, `72%` below baseline, `86` tests, Docker & CI). [Tableau dashboard](https://public.tableau.com/app/profile/michael.martiradonna/viz/AmesHomeSalesandModelError/AmesHomeSalesModelError) · [Live demo (wakes in ~30 s)](https://ames-home-price-lab.streamlit.app/) · [Video, 5:45](https://youtu.be/1mW6WnJn5k4)
 - **[Gym Swap](https://github.com/MichaelMartiradonna/gym-swap-demo)** — rules-driven exercise substitution app (`133` exercises, `270` reviewed comparisons, `362` source tests, Build `2.8.2`). Fixed all `7` Jira-filed bugs (`GS-1`–`GS-7`) with a `26`-check Playwright regression suite on desktop and phone in CI plus a Zendesk support workflow. [Live demo](https://gymswap.seeform.ai)
 
 ### Cloud & Kubernetes
